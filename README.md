@@ -1,14 +1,14 @@
 <a href="https://github.com/masterkain#gh-light-mode-only">
 <picture>
   <source media="(max-width: 1079px)" srcset="assets/hero-light-mobile.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m Kain, founder of iCoreTech. 9 open-source projects orbit him: codex-pooler, airbroke, nod, helm, wootty, warden-mcp, spotify-client, mattermost-timeline, mattermost-voice-messages. 761 GitHub stars on iCoreTech&#x27;s repositories, 23,504 GitHub contributions in the last year.">
+  <img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m Kain, founder of iCoreTech. 9 open-source projects orbit him: codex-pooler, airbroke, nod, helm, wootty, warden-mcp, spotify-client, mattermost-timeline, mattermost-voice-messages. 761 GitHub stars on iCoreTech&#x27;s repositories, 23,520 GitHub contributions in the last year.">
 </picture>
 </a>
 
 <a href="https://github.com/masterkain#gh-dark-mode-only">
 <picture>
   <source media="(max-width: 1079px)" srcset="assets/hero-dark-mobile.svg">
-  <img src="assets/hero-dark.svg" width="100%" alt="Hi, I&#x27;m Kain, founder of iCoreTech. 9 open-source projects orbit him: codex-pooler, airbroke, nod, helm, wootty, warden-mcp, spotify-client, mattermost-timeline, mattermost-voice-messages. 761 GitHub stars on iCoreTech&#x27;s repositories, 23,504 GitHub contributions in the last year.">
+  <img src="assets/hero-dark.svg" width="100%" alt="Hi, I&#x27;m Kain, founder of iCoreTech. 9 open-source projects orbit him: codex-pooler, airbroke, nod, helm, wootty, warden-mcp, spotify-client, mattermost-timeline, mattermost-voice-messages. 761 GitHub stars on iCoreTech&#x27;s repositories, 23,520 GitHub contributions in the last year.">
 </picture>
 </a>
 
@@ -88,28 +88,28 @@ Nine open-source projects from [iCoreTech](https://github.com/icoretech), each w
 <a href="https://github.com/icoretech/helm#gh-light-mode-only">
 <picture>
   <source media="(max-width: 1079px)" srcset="assets/projects/helm-light-mobile.svg">
-  <img src="assets/projects/helm-light.svg" width="100%" alt="helm: The iCoreTech Helm charts: opinionated Kubernetes deployments. 18 stars, 1,187 commits, 811 releases.">
+  <img src="assets/projects/helm-light.svg" width="100%" alt="helm: The iCoreTech Helm charts: opinionated Kubernetes deployments. 18 stars, 1,188 commits, 812 releases.">
 </picture>
 </a>
 
 <a href="https://github.com/icoretech/helm#gh-dark-mode-only">
 <picture>
   <source media="(max-width: 1079px)" srcset="assets/projects/helm-dark-mobile.svg">
-  <img src="assets/projects/helm-dark.svg" width="100%" alt="helm: The iCoreTech Helm charts: opinionated Kubernetes deployments. 18 stars, 1,187 commits, 811 releases.">
+  <img src="assets/projects/helm-dark.svg" width="100%" alt="helm: The iCoreTech Helm charts: opinionated Kubernetes deployments. 18 stars, 1,188 commits, 812 releases.">
 </picture>
 </a>
 
 <a href="https://github.com/icoretech/wootty#gh-light-mode-only">
 <picture>
   <source media="(max-width: 1079px)" srcset="assets/projects/wootty-light-mobile.svg">
-  <img src="assets/projects/wootty-light.svg" width="100%" alt="wootty: A browser terminal for shells, coding agents and long-running work. 32 stars, 556 commits, 28 releases, latest v0.3.3.">
+  <img src="assets/projects/wootty-light.svg" width="100%" alt="wootty: A browser terminal for shells, coding agents and long-running work. 32 stars, 558 commits, 28 releases, latest v0.3.3.">
 </picture>
 </a>
 
 <a href="https://github.com/icoretech/wootty#gh-dark-mode-only">
 <picture>
   <source media="(max-width: 1079px)" srcset="assets/projects/wootty-dark-mobile.svg">
-  <img src="assets/projects/wootty-dark.svg" width="100%" alt="wootty: A browser terminal for shells, coding agents and long-running work. 32 stars, 556 commits, 28 releases, latest v0.3.3.">
+  <img src="assets/projects/wootty-dark.svg" width="100%" alt="wootty: A browser terminal for shells, coding agents and long-running work. 32 stars, 558 commits, 28 releases, latest v0.3.3.">
 </picture>
 </a>
 
@@ -179,9 +179,9 @@ Nine open-source projects from [iCoreTech](https://github.com/icoretech), each w
 | :--- | :--- | ---: | ---: | ---: |
 | [codex-pooler](https://github.com/icoretech/codex-pooler) 🪐 | The self-hosted Codex gateway for teams, agents and you. | 247 | 4,862 | 187 |
 | [airbroke](https://github.com/icoretech/airbroke) 🪐 | Open-source, Sentry-compatible error catcher. Self-hosted, Postgres-backed. | 221 | 3,622 | 140 |
-| [helm](https://github.com/icoretech/helm) 🪐 | The iCoreTech Helm charts: opinionated Kubernetes deployments. | 18 | 1,187 | 811 |
+| [helm](https://github.com/icoretech/helm) 🪐 | The iCoreTech Helm charts: opinionated Kubernetes deployments. | 18 | 1,188 | 812 |
 | [warden-mcp](https://github.com/icoretech/warden-mcp) 🪐 | Vaultwarden / Bitwarden MCP server for credential-aware AI agents. | 37 | 490 | 109 |
-| [wootty](https://github.com/icoretech/wootty) 🪐 | A browser terminal for shells, coding agents and long-running work. | 32 | 556 | 28 |
+| [wootty](https://github.com/icoretech/wootty) 🪐 | A browser terminal for shells, coding agents and long-running work. | 32 | 558 | 28 |
 | [mattermost-timeline](https://github.com/icoretech/mattermost-timeline) 🪐 | Webhook-powered event timeline for Mattermost: deploys, alerts, incidents. | 11 | 392 | 30 |
 | [codex-action](https://github.com/icoretech/codex-action) | Run OpenAI Codex CLI non-interactively in GitHub Actions workflows. | 16 | 185 | 75 |
 | [spotify-client](https://github.com/icoretech/spotify-client) 🪐 | A Ruby client for the Spotify Web API. Small, complete, tested. | 79 | 76 | 4 |
@@ -197,7 +197,7 @@ Nine open-source projects from [iCoreTech](https://github.com/icoretech), each w
 | [nod](https://github.com/icoretech/nod) 🪐 | A browser extension for X: see who follows you, right beside each post. | 0 | 29 | 2 |
 | [bitwarden-cli-docker](https://github.com/icoretech/bitwarden-cli-docker) | 🐳 Bitwarden CLI Docker image built from official upstream releases | 0 | 36 | 0 |
 | [omniauth-lastfm](https://github.com/icoretech/omniauth-lastfm) | 🔌 OmniAuth strategy for Last.fm OAuth authentication | 0 | 34 | 0 |
-| [youtube-not-interested](https://github.com/icoretech/youtube-not-interested) | ⛔️ Right-click a YouTube thumbnail to mark the video Not interested (LibreWolf/Firefox extension) | 0 | 20 | 1 |
+| [youtube-not-interested](https://github.com/icoretech/youtube-not-interested) | ⛔️ Right-click a YouTube thumbnail to mark the video Not interested (LibreWolf/Firefox extension) | 0 | 21 | 1 |
 | [activerecord-s3-bucket-name-validator](https://github.com/icoretech/activerecord-s3-bucket-name-validator) | 💎 ActiveModel validator for Amazon S3 bucket names (general, directory, S3 Tables, S3 Vectors) with i18n | 0 | 14 | 2 |
 | [omniauth-microsoft-identity2](https://github.com/icoretech/omniauth-microsoft-identity2) | 🔌 OmniAuth strategy for Microsoft Identity (Entra ID) OAuth2/OpenID Connect authentication | 0 | 16 | 0 |
 | [omniauth-apple2](https://github.com/icoretech/omniauth-apple2) | 🔌 OmniAuth OAuth2 strategy for Sign in with Apple | 0 | 15 | 0 |
