@@ -1,14 +1,14 @@
 <a href="https://github.com/masterkain#gh-light-mode-only">
 <picture>
   <source media="(max-width: 1079px)" srcset="assets/hero-light-mobile.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m Kain, founder of iCoreTech. 9 open-source projects orbit him: codex-pooler, airbroke, nod, helm, wootty, warden-mcp, spotify-client, mattermost-timeline, mattermost-voice-messages. 770 GitHub stars on iCoreTech&#x27;s repositories, 25,635 GitHub contributions in the last year.">
+  <img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m Kain, founder of iCoreTech. 9 open-source projects orbit him: codex-pooler, airbroke, nod, helm, wootty, warden-mcp, spotify-client, mattermost-timeline, mattermost-voice-messages. 770 GitHub stars on iCoreTech&#x27;s repositories, 25,644 GitHub contributions in the last year.">
 </picture>
 </a>
 
 <a href="https://github.com/masterkain#gh-dark-mode-only">
 <picture>
   <source media="(max-width: 1079px)" srcset="assets/hero-dark-mobile.svg">
-  <img src="assets/hero-dark.svg" width="100%" alt="Hi, I&#x27;m Kain, founder of iCoreTech. 9 open-source projects orbit him: codex-pooler, airbroke, nod, helm, wootty, warden-mcp, spotify-client, mattermost-timeline, mattermost-voice-messages. 770 GitHub stars on iCoreTech&#x27;s repositories, 25,635 GitHub contributions in the last year.">
+  <img src="assets/hero-dark.svg" width="100%" alt="Hi, I&#x27;m Kain, founder of iCoreTech. 9 open-source projects orbit him: codex-pooler, airbroke, nod, helm, wootty, warden-mcp, spotify-client, mattermost-timeline, mattermost-voice-messages. 770 GitHub stars on iCoreTech&#x27;s repositories, 25,644 GitHub contributions in the last year.">
 </picture>
 </a>
 
@@ -60,14 +60,14 @@ Nine open-source projects from [iCoreTech](https://github.com/icoretech), each w
 <a href="https://github.com/icoretech/airbroke#gh-light-mode-only">
 <picture>
   <source media="(max-width: 1079px)" srcset="assets/projects/airbroke-light-mobile.svg">
-  <img src="assets/projects/airbroke-light.svg" width="100%" alt="airbroke: Open-source, Sentry-compatible error catcher. Self-hosted, Postgres-backed. 220 stars, 3,709 commits, 143 releases, latest v1.5.0.">
+  <img src="assets/projects/airbroke-light.svg" width="100%" alt="airbroke: Open-source, Sentry-compatible error catcher. Self-hosted, Postgres-backed. 220 stars, 3,710 commits, 143 releases, latest v1.5.0.">
 </picture>
 </a>
 
 <a href="https://github.com/icoretech/airbroke#gh-dark-mode-only">
 <picture>
   <source media="(max-width: 1079px)" srcset="assets/projects/airbroke-dark-mobile.svg">
-  <img src="assets/projects/airbroke-dark.svg" width="100%" alt="airbroke: Open-source, Sentry-compatible error catcher. Self-hosted, Postgres-backed. 220 stars, 3,709 commits, 143 releases, latest v1.5.0.">
+  <img src="assets/projects/airbroke-dark.svg" width="100%" alt="airbroke: Open-source, Sentry-compatible error catcher. Self-hosted, Postgres-backed. 220 stars, 3,710 commits, 143 releases, latest v1.5.0.">
 </picture>
 </a>
 
@@ -116,14 +116,14 @@ Nine open-source projects from [iCoreTech](https://github.com/icoretech), each w
 <a href="https://github.com/icoretech/warden-mcp#gh-light-mode-only">
 <picture>
   <source media="(max-width: 1079px)" srcset="assets/projects/warden-mcp-light-mobile.svg">
-  <img src="assets/projects/warden-mcp-light.svg" width="100%" alt="warden-mcp: Vaultwarden / Bitwarden MCP server for credential-aware AI agents. 41 stars, 552 commits, 139 releases.">
+  <img src="assets/projects/warden-mcp-light.svg" width="100%" alt="warden-mcp: Vaultwarden / Bitwarden MCP server for credential-aware AI agents. 41 stars, 554 commits, 140 releases, latest v0.2.100.">
 </picture>
 </a>
 
 <a href="https://github.com/icoretech/warden-mcp#gh-dark-mode-only">
 <picture>
   <source media="(max-width: 1079px)" srcset="assets/projects/warden-mcp-dark-mobile.svg">
-  <img src="assets/projects/warden-mcp-dark.svg" width="100%" alt="warden-mcp: Vaultwarden / Bitwarden MCP server for credential-aware AI agents. 41 stars, 552 commits, 139 releases.">
+  <img src="assets/projects/warden-mcp-dark.svg" width="100%" alt="warden-mcp: Vaultwarden / Bitwarden MCP server for credential-aware AI agents. 41 stars, 554 commits, 140 releases, latest v0.2.100.">
 </picture>
 </a>
 
@@ -178,9 +178,9 @@ Nine open-source projects from [iCoreTech](https://github.com/icoretech), each w
 | Project | What it is | Stars | Commits | Releases |
 | :--- | :--- | ---: | ---: | ---: |
 | [codex-pooler](https://github.com/icoretech/codex-pooler) 🪐 | The self-hosted Codex gateway for teams, agents and you. | 250 | 5,083 | 208 |
-| [airbroke](https://github.com/icoretech/airbroke) 🪐 | Open-source, Sentry-compatible error catcher. Self-hosted, Postgres-backed. | 220 | 3,709 | 143 |
+| [airbroke](https://github.com/icoretech/airbroke) 🪐 | Open-source, Sentry-compatible error catcher. Self-hosted, Postgres-backed. | 220 | 3,710 | 143 |
 | [helm](https://github.com/icoretech/helm) 🪐 | The iCoreTech Helm charts: opinionated Kubernetes deployments. | 18 | 1,267 | 885 |
-| [warden-mcp](https://github.com/icoretech/warden-mcp) 🪐 | Vaultwarden / Bitwarden MCP server for credential-aware AI agents. | 41 | 552 | 139 |
+| [warden-mcp](https://github.com/icoretech/warden-mcp) 🪐 | Vaultwarden / Bitwarden MCP server for credential-aware AI agents. | 41 | 554 | 140 |
 | [wootty](https://github.com/icoretech/wootty) 🪐 | A browser terminal for shells, coding agents and long-running work. | 32 | 591 | 30 |
 | [mattermost-timeline](https://github.com/icoretech/mattermost-timeline) 🪐 | Webhook-powered event timeline for Mattermost: deploys, alerts, incidents. | 11 | 442 | 31 |
 | [codex-action](https://github.com/icoretech/codex-action) | Run OpenAI Codex CLI non-interactively in GitHub Actions workflows. | 17 | 205 | 84 |
@@ -209,7 +209,7 @@ Nine open-source projects from [iCoreTech](https://github.com/icoretech), each w
 | [eeevp](https://github.com/icoretech/eeevp) | 🔐 Zero-trust streaming concept with browser-side video encryption, built for Synteq Hackathon 2026. | 0 | 8 | 0 |
 | [omniauth-slack2](https://github.com/icoretech/omniauth-slack2) | 🔌 OmniAuth strategy for Slack OpenID Connect authentication | 0 | 4 | 0 |
 
-<sub>Commits count every author on the default branch. Releases are published GitHub releases, prereleases included. Updated 2026-12-30.</sub>
+<sub>Commits count every author on the default branch. Releases are published GitHub releases, prereleases included. Updated 2026-12-31.</sub>
 
 </details>
 
